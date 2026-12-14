@@ -1,0 +1,29 @@
+# PC-GITA is distributed under a data-use agreement: no audio, embeddings or speaker data here
+wav/
+*.wav
+*.zip
+*.npz
+*.npy
+*.csv
+*.json
+cache/
+cache_baseline/
+pooled/
+results/
+results_cv/
+saved_models/
+xai_exports/
+local_run/
+pcgita_audio/
+
+# internal revision notes
+README_revision_fr.md
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# generated figures
+figures_out/

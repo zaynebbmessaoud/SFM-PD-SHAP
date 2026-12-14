@@ -1,0 +1,14 @@
+# Versions used for the local runs (classical baselines, statistics, SHAP).
+# Hidden-state extraction (step1_extract.py) was run on Kaggle (GPU) with its default image.
+numpy==2.4.4
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.8.0
+xgboost==3.2.0
+shap==0.54.1
+librosa==0.11.0
+praat-parselmouth==0.4.7
+matplotlib==3.10.0
+tqdm==4.68.2
+torch==2.11.0
+transformers==5.10.2
